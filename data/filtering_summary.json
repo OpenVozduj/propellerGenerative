@@ -1,0 +1,37 @@
+{
+  "config": {
+    "MACH_MAX": 0.7,
+    "ETA_MIN": 0.6,
+    "GAP_MAX": 0.1,
+    "TEST_SIZE": 0.1,
+    "VAL_FRACTION": 0.2,
+    "INTERNAL_SPLIT": true,
+    "SEED": 42,
+    "A_SOUND": 340.3
+  },
+  "N_bruto": 71976,
+  "N_final": 13030,
+  "condiciones_indep": 986,
+  "grupos_Brun": 2857,
+  "balance_B": {
+    "2": 4383,
+    "3": 4390,
+    "4": 4257
+  },
+  "M_tip_max": 0.6999794299147811,
+  "split": {
+    "test": {
+      "individuos": 1347,
+      "condiciones": 99
+    },
+    "train": {
+      "individuos": 9294,
+      "condiciones": 709
+    },
+    "val": {
+      "individuos": 2389,
+      "condiciones": 178
+    }
+  },
+  "sha256_filtered": "d439d68648f75affcfb118294768071896a070a03ccc611aa70d109e27902b66"
+}
